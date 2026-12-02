@@ -50,9 +50,8 @@ Step 3: Tomcat Deployment
 
 Step 4: Access the Application
 - Public Web Portal: http://localhost:8080/EventTicketBookingSystem/
-- Admin Portal: http://localhost:8080/EventTicketBookingSystem/admin/login
-  Default Admin Username: admin
-  Default Admin Password: admin123
+
+
 
 
 ### Entity Relationship Description
